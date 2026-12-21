@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f5f0e9">
+<title>m.i.a. — Made in Action</title>
+<style>
+:root{--blush:#e8c6cc;--espresso:#49372f;--ivory:#f5f0e9;--taupe:#b5a395;--ink:#242323}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ivory);color:var(--espresso);font-family:Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}.announcement{background:var(--espresso);color:#fff;text-align:center;padding:10px 14px;font-size:9px;letter-spacing:2.2px}
+header{height:76px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #49372f18}
+.logo{font-family:Georgia,serif;font-size:29px;letter-spacing:3px}.nav{display:flex;gap:30px;font-size:10px;letter-spacing:1.6px;text-transform:uppercase}.bag{font-size:10px;letter-spacing:1.5px}
+.hero{min-height:590px;display:grid;grid-template-columns:1fr 1fr;background:var(--blush)}
+.hero-copy{padding:90px 10% 75px 14%;display:flex;flex-direction:column;justify-content:center}
+.eyebrow{font-size:9px;letter-spacing:3px;text-transform:uppercase;margin-bottom:24px}
+h1{font:normal clamp(48px,6vw,83px)/.98 Georgia,serif;letter-spacing:-2px;margin:0 0 22px}
+.hero p{font:normal 15px/1.8 Georgia,serif;max-width:340px;margin:0 0 32px;color:#5e4941}
+.cta{display:inline-block;width:max-content;background:var(--espresso);color:white;padding:16px 27px;font-size:9px;letter-spacing:2px;text-transform:uppercase}
+.hero-art{position:relative;overflow:hidden;min-height:590px;background:linear-gradient(135deg,#dfb9c0,#f0dadd)}
+.orbit{position:absolute;width:62%;height:80%;left:19%;top:10%;border:1px solid #fff8;border-radius:50%;transform:rotate(17deg)}
+.sculpt{position:absolute;width:43%;height:73%;left:29%;top:14%;border-radius:48% 48% 24% 24%;background:linear-gradient(100deg,#a77c7e,#d4a5aa 42%,#b9878d);box-shadow:25px 25px 50px #79575a30;transform:rotate(5deg)}
+.sculpt:before{content:"";position:absolute;left:17%;top:8%;width:66%;height:28%;border:13px solid #f1d9dc;border-bottom:0;border-radius:50% 50% 0 0}
+.sculpt:after{content:"";position:absolute;left:10%;right:10%;top:40%;height:1px;background:#f5dfe280;box-shadow:0 9px #f5dfe830}
+.art-word{position:absolute;bottom:30px;right:35px;font:italic 18px Georgia,serif;color:#fff;letter-spacing:1px}
+.intro{text-align:center;padding:88px 20px 70px}.intro .eyebrow{color:#927c70}.intro h2,.product-copy h2,.story h2{font:normal clamp(34px,4vw,52px)/1.1 Georgia,serif;margin:0 0 17px}.intro p{font:14px/1.8 Georgia,serif;color:#77645a;max-width:470px;margin:auto}
+.product{display:grid;grid-template-columns:1.05fr .95fr;min-height:540px;background:#eee5df}
+.product-visual{background:linear-gradient(145deg,#d8c1b9,#c5a99e);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.set-shape{width:210px;height:330px;position:relative}
+.leggings{position:absolute;bottom:0;left:36px;width:138px;height:230px;background:linear-gradient(90deg,#49372f,#6a5045 50%,#49372f);clip-path:polygon(8% 0,92% 0,100% 100%,58% 100%,50% 38%,42% 100%,0 100%)}
+.bra{position:absolute;top:0;left:45px;width:120px;height:95px;background:#49372f;clip-path:polygon(8% 20%,32% 0,42% 20%,58% 20%,68% 0,92% 20%,100% 100%,0 100%)}
+.product-visual:after{content:"m.i.a.";position:absolute;bottom:25px;left:30px;color:#fff9;font:italic 16px Georgia,serif;letter-spacing:2px}
+.product-copy{padding:80px 12%;display:flex;flex-direction:column;justify-content:center}
+.product-copy .eyebrow{color:#947d70}.product-copy p{font:14px/1.9 Georgia,serif;color:#77645a;max-width:380px}
+.details{display:flex;gap:28px;margin:20px 0 30px;font-size:9px;letter-spacing:1.3px;text-transform:uppercase;color:#79675d;flex-wrap:wrap}
+.story{text-align:center;padding:95px 20px;background:var(--espresso);color:var(--ivory)}
+.story .eyebrow{color:var(--blush)}.story h2{font-size:clamp(38px,5vw,62px)}.story p{font:italic 16px/1.8 Georgia,serif;color:#e1d2c9;max-width:450px;margin:20px auto 0}
+footer{padding:28px 7%;display:flex;justify-content:space-between;align-items:center;font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:#8b786d}
+@media(max-width:700px){header{height:65px;padding:0 5%}.nav{gap:13px;font-size:8px}.nav a:nth-child(2){display:none}.logo{font-size:25px}.hero{grid-template-columns:1fr}.hero-copy{padding:70px 9% 60px}.hero-art{min-height:390px}.product{grid-template-columns:1fr}.product-visual{min-height:390px}.product-copy{padding:65px 9%}.intro{padding:70px 22px}footer{gap:15px;flex-wrap:wrap}}
+</style>
+</head>
+<body>
+<div class="announcement">THE FORM COLLECTION · COMING SOON</div>
+<header>
+  <a class="logo" href="#">m.i.a.</a>
+  <nav class="nav"><a href="#shop">Shop</a><a href="#story">Our story</a><a href="#details">The details</a></nav>
+  <span class="bag">BAG (0)</span>
+</header>
+<main>
+<section class="hero">
+  <div class="hero-copy">
+    <div class="eyebrow">The art of movement</div>
+    <h1>Made for<br>your form.</h1>
+    <p>Thoughtfully designed activewear for the way you move, grow, and show up.</p>
+    <a class="cta" href="#shop">Discover the collection</a>
+  </div>
+  <div class="hero-art" aria-label="Abstract blush-toned fashion artwork">
+    <div class="orbit"></div><div class="sculpt"></div><div class="art-word">Move with intention.</div>
+  </div>
+</section>
+<section class="intro" id="details">
+  <div class="eyebrow">A new kind of essential</div>
+  <h2>Form meets feeling.</h2>
+  <p>Clean lines. Considered details. A soft, sculpting feel made to move with you.</p>
+</section>
+<section class="product" id="shop">
+  <div class="product-visual" aria-label="Abstract illustration of the MIA Sculpt Set">
+    <div class="set-shape"><div class="bra"></div><div class="leggings"></div></div>
+  </div>
+  <div class="product-copy">
+    <div class="eyebrow">MIA — 001 · The Form Collection</div>
+    <h2>The MIA<br>Sculpt Set</h2>
+    <p>A matching set designed with a clean silhouette, a smooth finish, and a confident feel. The first expression of MIA.</p>
+    <div class="details"><span>Matte finish</span><span>Soft stretch</span><span>XS — M</span></div>
+    <a class="cta" href="mailto:hello@miaactivewear.com?subject=MIA%20Sculpt%20Set%20updates">Join the updates</a>
+  </div>
+</section>
+<section class="story" id="story">
+  <div class="eyebrow">The MIA point of view</div>
+  <h2>MADE IN ACTION.</h2>
+  <p>For every version of you becoming. Move with purpose. Make it yours.</p>
+</section>
+</main>
+<footer><span>m.i.a. — Made in Action</span><span>THE FORM COLLECTION</span><span>© MIA</span></footer>
+</body>
+</html>
